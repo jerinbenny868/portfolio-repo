@@ -4,31 +4,38 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
-    title: "Travel Booking App",
+    title: "Netflix Clone",
     description:
-      "A full-stack travel booking platform with user/admin roles, package management, and real-time pricing customization.",
+      "A fully functional Netflix clone with user authentication, movie browsing, and watchlist features.",
     tech: ["React", "Node.js", "MongoDB", "JWT", "Tailwind"],
-    image: "/projects/travel-booking.png", // Replace with your image path
-    github: "https://github.com/yourusername/travel-app",
-    demo: "https://travel-app-demo.vercel.app",
+    image: "/projects/Netfix.png", // Replace with your image path
+    github: "https://github.com/jerinbenny868/netflix-clone",
+    demo: "https://netfliz-clone-ui.netlify.app/",
   },
   {
-    title: "Mental Health Journal",
+    title: "Tomatto - Food Delivery App",
     description:
-      "A minimalist journaling app with daily prompts, mood tracking, and offline support for mental wellness.",
-    tech: ["Next.js", "TypeScript", "IndexedDB", "Framer Motion"],
-    image: "/projects/journal.png",
-    github: "https://github.com/yourusername/journal-app",
-    demo: "https://journal-demo.vercel.app",
+      "A food delivery platform with restaurant listings, user authentication, and order management.",
+    tech: [
+      "React.js",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+    image: "/projects/tomatto.png",
+    github: "https://github.com/jerinbenny868/food-app",
+    demo: "https://tomatto.netlify.app/",
   },
   {
-    title: "Optical Shop Platform",
+    title: "Portfolio Website",
     description:
-      "Multi-vendor system for optical stores to list products, manage orders, and track appointments.",
-    tech: ["MERN Stack", "Redux Toolkit", "Cloudinary", "Stripe"],
-    image: "/projects/optical-shop.png",
-    github: "https://github.com/yourusername/optical-platform",
-    demo: "https://optical-platform.vercel.app",
+      "A personal portfolio showcasing my skills, projects, and contact information.",
+    tech: ["React", "Tailwind CSS"],
+    image: "/projects/portfolio.png",
+    github: "https://github.com/jerinbenny868/portfolio-repo",
+    demo: "https://jerinbenny-portfolio.netlify.app/",
   },
 ];
 
@@ -131,7 +138,7 @@ const ProjectSection = () => {
           ))}
         </div>
         <motion.a
-          href="https://github.com/your-github-username"
+          href="https://github.com/jerinbenny868"
           target="_blank"
           rel="noopener noreferrer"
           whileHover={{ scale: 1.05 }}
